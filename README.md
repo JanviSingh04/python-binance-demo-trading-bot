@@ -1,18 +1,17 @@
 <<<<<<< HEAD
-# Binance Futures Trading Bot
+# Binance Futures Trading Bot (Python)
 
 A simplified trading bot built in Python for Binance Futures Demo/Testnet.
 
 ## Features
 
-- Place MARKET orders
-- Place LIMIT orders
-- BUY and SELL support
-- Command-line interface using Typer
-- Logging support
-- Error handling
-- Input validation
-- Binance Futures REST API integration
+- Market & Limit order execution
+- BUY / SELL support
+- Binance Futures Testnet integration
+- CLI-based input system (Typer/Argparse)
+- Logging system for all API calls
+- Input validation layer
+- Modular architecture (client, orders, validators)
 
 ---
 
@@ -32,6 +31,14 @@ trading_bot/
 ├── final_test.py
 ├── requirements.txt
 └── README.md
+
+## What I learned
+- REST API integration
+- Binance Futures trading logic
+- Secure API authentication
+- Error handling in production systems
+- Logging and debugging strategies
+- Modular Python project structure
 =======
 # python-binance-demo-trading-bot
 A Python-based Binance Futures Demo Trading Bot with MARKET/LIMIT order support, CLI interface, logging, validation, and REST API integration.
