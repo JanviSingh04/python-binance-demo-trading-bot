@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Binance Futures Trading Bot (Python)
 
 A simplified trading bot built in Python for Binance Futures Demo/Testnet.
@@ -39,7 +39,7 @@ trading_bot/
 - Error handling in production systems
 - Logging and debugging strategies
 - Modular Python project structure
-=======
+
 # python-binance-demo-trading-bot
 A Python-based Binance Futures Demo Trading Bot with MARKET/LIMIT order support, CLI interface, logging, validation, and REST API integration.
->>>>>>> 47ce97dc543ddfc3c9d402c5ce6507398912df32
+
